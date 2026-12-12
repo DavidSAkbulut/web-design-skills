@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en">
-<!-- Reference build for the live-globe-flight-film skill: the real SkyRoam website. Live at https://smyrna-pergamum.github.io/skyroam/ -->
+<!-- Reference build for the live-globe-flight-film skill: the real SkyRoam website. Live at https://davidsakbulut.github.io/skyroam/ -->
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -240,10 +240,10 @@ main { position: relative; z-index: 2; }
   </div>
 
   <header class="top">
-    <a class="top__mark" href="https://smyrna-pergamum.github.io/skyroam/">SkyRoam</a>
+    <a class="top__mark" href="https://davidsakbulut.github.io/skyroam/">SkyRoam</a>
     <nav class="top__nav" aria-label="Site">
       <button class="quiet" type="button" id="langBtn" aria-label="Türkçe">TR</button>
-      <a class="top__play" href="https://smyrna-pergamum.github.io/skyroam/play.html" data-i18n="play">Play now</a>
+      <a class="top__play" href="https://davidsakbulut.github.io/skyroam/play.html" data-i18n="play">Play now</a>
     </nav>
   </header>
 
@@ -285,7 +285,7 @@ main { position: relative; z-index: 2; }
       <div class="chapter__text">
         <p class="chapter__where" data-i18n="w5">Pergamon, after dark</p>
         <h2 class="chapter__head" id="h5" data-i18n="h5">Where will you take off?</h2>
-        <form class="takeoff" id="takeoff" action="https://smyrna-pergamum.github.io/skyroam/play.html" method="get" role="search" autocomplete="off">
+        <form class="takeoff" id="takeoff" action="https://davidsakbulut.github.io/skyroam/play.html" method="get" role="search" autocomplete="off">
           <label class="visually-hidden" for="town" data-i18n="townLabel">Town or city to take off from</label>
           <input class="takeoff__input" id="town" name="town" type="search" placeholder="Type any town" data-i18n-ph="townPh" aria-describedby="takeoffMsg">
           <button class="pill" type="submit" id="takeoffBtn" data-i18n="takeoff">Take off</button>
@@ -293,7 +293,7 @@ main { position: relative; z-index: 2; }
         <p class="takeoff__msg" id="takeoffMsg" role="status" aria-live="polite"></p>
         <ul class="takeoff__list" id="townList" hidden></ul>
         <p class="chapter__small" data-i18n="l5">The map is free and flat in Lite mode. Add your own free Cesium ion key for mountains and buildings; it never leaves your browser.</p>
-        <p class="chapter__links"><a href="https://smyrna-pergamum.github.io/skyroam/play.html" data-i18n="openGame">Open the game</a> <a href="https://github.com/smyrna-pergamum/skyroam" data-i18n="source">Source code</a></p>
+        <p class="chapter__links"><a href="https://davidsakbulut.github.io/skyroam/play.html" data-i18n="openGame">Open the game</a> <a href="https://github.com/DavidSAkbulut/skyroam" data-i18n="source">Source code</a></p>
       </div>
     </section>
   </main>
@@ -552,7 +552,7 @@ function playUrl(r) {
     alt: String(Math.round((r.elevation || 0) + 450)),
   });
   if (lastCentury) q.set('ac', lastCentury);
-  return `https://smyrna-pergamum.github.io/skyroam/play.html?${q}`;
+  return `https://davidsakbulut.github.io/skyroam/play.html?${q}`;
 }
 const say = (text, err = false) => { msg.textContent = text; msg.classList.toggle('is-error', err); };
 form.addEventListener('submit', async e => {

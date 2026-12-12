@@ -7,7 +7,7 @@ An AI skill (Claude Code / Agent Skills) for security, monitoring and threat-int
 grid with scanlines, corner brackets, chamfered panels with a glowing orange tick and mono system labels. Its signature
 is a **radar that actually finds things**: the sweep lights demo contacts and logs them in a live contact feed.
 
-The reference build is the real website for **[DarkWatch AI](https://github.com/smyrna-pergamum/darkwatch-ai)**, an
+The reference build is the real website for **[DarkWatch AI](https://github.com/DavidSAkbulut/darkwatch-ai)**, an
 open-source, self-hosted darknet monitoring and threat-intelligence platform, in English and Turkish. Every fact on it
 comes from the project's README, changelog and source code (the risk gauge uses the platform's own formula); demo
 findings use a fictional organisation and are labelled as such.
@@ -52,7 +52,7 @@ hud-radar-console/
 ## Install
 
 ```bash
-/plugin marketplace add smyrna-pergamum/web-design-skills
+/plugin marketplace add DavidSAkbulut/web-design-skills
 /plugin install hud-radar-console@web-design-skills
 ```
 

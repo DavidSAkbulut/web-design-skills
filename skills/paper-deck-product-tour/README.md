@@ -8,7 +8,7 @@ edges flying in from the corners, real screenshots on paper sheets with a torn n
 the product's module colours, a typing AI bubble, a fan of phones and a book-cover download slide. On phones the deck
 becomes an ordinary scrolling page.
 
-The reference build is the real website for **[Office Werkstatt](https://github.com/smyrna-pergamum/office-werkstatt)**,
+The reference build is the real website for **[Office Werkstatt](https://github.com/DavidSAkbulut/office-werkstatt)**,
 an open-source office suite that works fully offline (Word, Excel, Slide, Note, Draw, PDF, Design, Form and AI
 Werkzeug), in English, German and Turkish. Every fact on it comes from the app's README and release notes.
 
@@ -50,7 +50,7 @@ paper-deck-product-tour/
 ## Install
 
 ```bash
-/plugin marketplace add smyrna-pergamum/web-design-skills
+/plugin marketplace add DavidSAkbulut/web-design-skills
 /plugin install paper-deck-product-tour@web-design-skills
 ```
 
@@ -70,13 +70,13 @@ node scripts/screenshots.mjs example/index.html screenshots
 ## Updating the Office Werkstatt site for a new release
 
 Change the badge on the Android slide (`mob.new`), the version on the cover (`.ver`) and any new platforms in the perks
-list and the platform cards, using the notes on [GitHub Releases](https://github.com/smyrna-pergamum/office-werkstatt/releases).
+list and the platform cards, using the notes on [GitHub Releases](https://github.com/DavidSAkbulut/office-werkstatt/releases).
 The live site is published from the app repository's `docs/` folder at
-<https://smyrna-pergamum.github.io/office-werkstatt/>.
+<https://davidsakbulut.github.io/office-werkstatt/>.
 
 ## Credits and notes
 
-- Content, logo and screenshots are from the [Office Werkstatt](https://github.com/smyrna-pergamum/office-werkstatt)
+- Content, logo and screenshots are from the [Office Werkstatt](https://github.com/DavidSAkbulut/office-werkstatt)
   repository (MIT). Documents shown in the screenshots are sample files.
 - Fonts: [Inter](https://rsms.me/inter/) and [Lora](https://fonts.google.com/specimen/Lora) (SIL Open Font License),
   bundled from Fontsource; see `example/site/fonts/LICENSE.txt`.
@@ -94,4 +94,4 @@ kaydırma bir slayt; açık ve renkli slaytlar sırayla gelir. Köşelerden uça
 ekran görüntülü kâğıt sayfalar ve üstlerinde yırtık not kâğıdı, modül renklerinde süzülen çizgi şekiller, yazı yazan
 yapay zekâ balonu, telefon yelpazesi ve kitap kapağı şeklinde indirme slaytı. Telefonda normal kaydırılan sayfaya
 dönüşür. Örnek site, gerçek **Office Werkstatt** sitesidir (EN/DE/TR). Kurulum:
-`/plugin marketplace add smyrna-pergamum/web-design-skills` ve `/plugin install paper-deck-product-tour@web-design-skills`.
+`/plugin marketplace add DavidSAkbulut/web-design-skills` ve `/plugin install paper-deck-product-tour@web-design-skills`.

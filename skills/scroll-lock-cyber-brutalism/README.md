@@ -8,7 +8,7 @@ labels and one brass light. Its signature is **scroll to lock**: a three.js padl
 scrolling. It approaches, the shackle drops, the lock recoils and an amber pulse ring spreads. All of it rewinds when
 you scroll back up.
 
-The reference build is the real website for **[Kilit Messenger](https://github.com/smyrna-pergamum/kilit-messenger)**,
+The reference build is the real website for **[Kilit Messenger](https://github.com/DavidSAkbulut/kilit-messenger)**,
 a post-quantum, serverless messenger and encrypted vault over Tor, in English and Turkish. Every claim on it comes
 from the app's README, threat model or privacy policy.
 
@@ -53,7 +53,7 @@ scroll-lock-cyber-brutalism/
 ## Install
 
 ```bash
-/plugin marketplace add smyrna-pergamum/web-design-skills
+/plugin marketplace add DavidSAkbulut/web-design-skills
 /plugin install scroll-lock-cyber-brutalism@web-design-skills
 ```
 
@@ -73,11 +73,11 @@ node scripts/screenshots.mjs example/index.html screenshots
 ## Updating the Kilit site for a new release
 
 Change the version, file names, sizes and SHA-256 values in the Download section and the hero meta row, using the
-release notes on [GitHub Releases](https://github.com/smyrna-pergamum/kilit-messenger/releases).
+release notes on [GitHub Releases](https://github.com/DavidSAkbulut/kilit-messenger/releases).
 
 ## Credits and notes
 
-- Content, screenshots and icon are from the [Kilit Messenger](https://github.com/smyrna-pergamum/kilit-messenger)
+- Content, screenshots and icon are from the [Kilit Messenger](https://github.com/DavidSAkbulut/kilit-messenger)
   repository (GPL-3.0-or-later). The people and messages in the screenshots are made up.
 - [three.js](https://threejs.org/) r128 (MIT) from cdnjs. Fonts: [Space Grotesk](https://fonts.google.com/specimen/Space+Grotesk),
   [Inter](https://fonts.google.com/specimen/Inter) and [IBM Plex Mono](https://fonts.google.com/specimen/IBM+Plex+Mono)
@@ -96,4 +96,4 @@ zemin, ince teknik çizgili asimetrik grid, amber artı işaretleri, büyük sı
 **Scroll-to-Lock**: ziyaretçi aşağı kaydırdıkça 3D kilit merkeze gelir, halkası kapanır, kısa bir geri tepme olur ve
 amber ışık halkası yayılır. Yukarı kaydırınca animasyon geri sarar. Örnek site, gerçek **Kilit Messenger** sitesidir
 (EN/TR). Tüm iddialar uygulamanın README, tehdit modeli ve gizlilik belgelerinden gelir. Kurulum:
-`/plugin marketplace add smyrna-pergamum/web-design-skills` ve `/plugin install scroll-lock-cyber-brutalism@web-design-skills`.
+`/plugin marketplace add DavidSAkbulut/web-design-skills` ve `/plugin install scroll-lock-cyber-brutalism@web-design-skills`.

@@ -44,7 +44,7 @@ paper-notebook-landing/
 As a Claude Code plugin (recommended):
 
 ```bash
-/plugin marketplace add smyrna-pergamum/web-design-skills
+/plugin marketplace add DavidSAkbulut/web-design-skills
 /plugin install paper-notebook-landing@web-design-skills
 ```
 
@@ -59,7 +59,7 @@ Then ask, for example:
 
 ## View the example
 
-Live: **https://smyrna-pergamum.github.io/web-design-skills/skills/paper-notebook-landing/example/**
+Live: **https://davidsakbulut.github.io/web-design-skills/skills/paper-notebook-landing/example/**
 
 Or open `example/index.html` locally in any browser.
 
@@ -91,5 +91,5 @@ Code and documentation: [MIT](../../LICENSE).
 Bu klasör, sıcak "kâğıt defter" tarzında açılış sayfaları tasarlayan bir yapay zekâ skill'idir.
 `SKILL.md` stil kurallarını, bölüm kalıplarını ve kontrol listesini; `references/components.md` hazır kod parçalarını;
 `example/index.html` üç dilli (TR/EN/DE) kurgusal Atlasio örnek sitesini; `screenshots/` ise tüm bölümlerin görüntülerini içerir.
-Kurulum: `/plugin marketplace add smyrna-pergamum/web-design-skills` ve `/plugin install paper-notebook-landing@web-design-skills`,
+Kurulum: `/plugin marketplace add DavidSAkbulut/web-design-skills` ve `/plugin install paper-notebook-landing@web-design-skills`,
 ya da bu klasörü `~/.claude/skills/paper-notebook-landing` altına kopyalayın.

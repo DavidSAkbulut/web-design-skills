@@ -50,7 +50,7 @@ constellation-velvet-academy/
 ## Install
 
 ```bash
-/plugin marketplace add smyrna-pergamum/web-design-skills
+/plugin marketplace add DavidSAkbulut/web-design-skills
 /plugin install constellation-velvet-academy@web-design-skills
 ```
 

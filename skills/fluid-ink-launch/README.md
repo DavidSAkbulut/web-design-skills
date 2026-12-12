@@ -8,7 +8,7 @@ a **glass snow globe** hero holding the product icon, colourful hashtag pills, p
 a cream stats panel with counters, screenshots, per-platform downloads and GitHub link cards. Motion by GSAP + ScrollTrigger.
 
 The reference build is the real site of **STOWAWAY**, a portable offline AI on a USB stick
-([live](https://smyrna-pergamum.github.io/STOWAWAY-portable-ai/)).
+([live](https://davidsakbulut.github.io/STOWAWAY-portable-ai/)).
 
 ![Hero with fluid ink and snow globe](screenshots/01-hero.png)
 
@@ -44,7 +44,7 @@ fluid-ink-launch/
 ## Install
 
 ```bash
-/plugin marketplace add smyrna-pergamum/web-design-skills
+/plugin marketplace add DavidSAkbulut/web-design-skills
 /plugin install fluid-ink-launch@web-design-skills
 ```
 
@@ -82,4 +82,4 @@ Code and documentation: [MIT](../../LICENSE), except the React Bits effect code 
 Geliştirici araçları ve uygulama sürümleri için deneysel bir tanıtım sayfası skill'i: koyu sayfa, dev başlıklar,
 parlak hap etiketler, tıklayınca sesle sıçrayan gökkuşağı akışkan mürekkep imleci, ürün ikonunu taşıyan sallanabilen
 kar küresi, GSAP kaydırma animasyonları. Örnek: STOWAWAY'in gerçek sitesi.
-Kurulum: `/plugin marketplace add smyrna-pergamum/web-design-skills` ve `/plugin install fluid-ink-launch@web-design-skills`.
+Kurulum: `/plugin marketplace add DavidSAkbulut/web-design-skills` ve `/plugin install fluid-ink-launch@web-design-skills`.

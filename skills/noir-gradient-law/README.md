@@ -42,7 +42,7 @@ noir-gradient-law/
 ## Install
 
 ```bash
-/plugin marketplace add smyrna-pergamum/web-design-skills
+/plugin marketplace add DavidSAkbulut/web-design-skills
 /plugin install noir-gradient-law@web-design-skills
 ```
 
@@ -77,4 +77,4 @@ Code and documentation: [MIT](../../LICENSE). Example images: copyright-free (se
 
 Hukuk ve danışmanlık büroları için siyah zeminli, ateş gradyanlı (sarı → turuncu → kırmızı), heykel fotoğraflı cesur bir
 web tasarım skill'i. Örnek site kurgusal "Atlasio Law" (EN/TR). Kurulum:
-`/plugin marketplace add smyrna-pergamum/web-design-skills` ve `/plugin install noir-gradient-law@web-design-skills`.
+`/plugin marketplace add DavidSAkbulut/web-design-skills` ve `/plugin install noir-gradient-law@web-design-skills`.

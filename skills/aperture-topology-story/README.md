@@ -10,7 +10,7 @@ link the results to observations, and everything folds into a report. Then the a
 glowing closing line. After that come calm technical sections: an architecture switcher, module blocks, a searchable
 catalog table, a scope split, a terminal and link-card footer. All of it rewinds when you scroll back up.
 
-The reference build is the real website for **[OSINT-Book](https://github.com/smyrna-pergamum/osint-book)**, a passive,
+The reference build is the real website for **[OSINT-Book](https://github.com/DavidSAkbulut/osint-book)**, a passive,
 source-first OSINT notebook for Android and Windows, in English and Turkish. It uses the app's own colours: the icon's
 orange, the dark theme's brown-black for the page and the light theme's cream for the workspace. Every claim comes from
 the app's README, user guide, API registry and release notes. The story's data is sample data (`example.org`,

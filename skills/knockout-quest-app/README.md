@@ -55,10 +55,10 @@ knockout-quest-app/
 
 ```bash
 # Claude Code (2.1.275+ in one step)
-/plugin install knockout-quest-app --marketplace smyrna-pergamum/web-design-skills
+/plugin install knockout-quest-app --marketplace DavidSAkbulut/web-design-skills
 
 # Claude Code (older versions)
-/plugin marketplace add smyrna-pergamum/web-design-skills
+/plugin marketplace add DavidSAkbulut/web-design-skills
 /plugin install knockout-quest-app@web-design-skills
 ```
 
@@ -77,7 +77,7 @@ node scripts/screenshots.mjs example screenshots
 
 ## Credits and notes
 
-- **FitVita** is a real app: [github.com/smyrna-pergamum/fitvita](https://github.com/smyrna-pergamum/fitvita)
+- **FitVita** is a real app: [github.com/DavidSAkbulut/fitvita](https://github.com/DavidSAkbulut/fitvita)
   (GPL-3.0-or-later). App screenshots and icon come from that project. Download links point to its v0.3.2 release.
 - Videos and photos: [Pexels](https://www.pexels.com/license/) (free to use), supplied by the repository owner;
   trimmed, resized and compressed.

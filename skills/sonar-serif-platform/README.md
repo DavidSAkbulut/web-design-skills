@@ -10,7 +10,7 @@ FAQ. The sonar layer: the hero keeps pinging and lights contacts as echoes, a **
 through the product's layers and returns findings, and optional **Web Audio** pings and echoes play behind a toggle.
 Colours are taken from the product's own UI.
 
-The reference build is the real website for **[MailSonar](https://github.com/smyrna-pergamum/mailsonar)**, a
+The reference build is the real website for **[MailSonar](https://github.com/DavidSAkbulut/mailsonar)**, a
 local-first e-mail forensics and incident-response workbench, in English and Turkish. Its palette comes from the
 app's dark theme (`src/nightwire.css`); every fact comes from the project's README and sources, and all demo data
 is the app's synthetic BEC case (reserved `*.test` / `example.net` domains, RFC 5737 IPs).
@@ -56,7 +56,7 @@ sonar-serif-platform/
 ## Install
 
 ```bash
-/plugin marketplace add smyrna-pergamum/web-design-skills
+/plugin marketplace add DavidSAkbulut/web-design-skills
 /plugin install sonar-serif-platform@web-design-skills
 ```
 

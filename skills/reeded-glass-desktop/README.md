@@ -9,8 +9,8 @@ follows the pointer, bending the picture with colour fringes at its rim. Scrolli
 a frosted pane holding the real product: an app-window capture, looping clips, a type wall, pill lists, a photo
 mosaic and a live silhouette clock. A rainbow-edged cursor and one lime action colour finish it.
 
-The reference build is the real website for **[SPINNAKER](https://github.com/smyrna-pergamum/SPINNAKER-windows-themes)**,
-a free Windows 11 theme studio ([live site](https://smyrna-pergamum.github.io/SPINNAKER-windows-themes/)). Every
+The reference build is the real website for **[SPINNAKER](https://github.com/DavidSAkbulut/SPINNAKER-windows-themes)**,
+a free Windows 11 theme studio ([live site](https://davidsakbulut.github.io/SPINNAKER-windows-themes/)). Every
 count comes from the app's code; the clips and cat photos are from Pexels and credited in the footer.
 
 ![Hero](screenshots/01-hero.png)

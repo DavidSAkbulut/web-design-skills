@@ -73,4 +73,4 @@ A whole restaurant page built as a generous shared table on a chalkboard. The re
 - [ ] Food and music credits remain accessible in the footer.
 - [ ] Desktop and mobile screenshots capture each section.
 
-Install: `/plugin install chalkboard-kitchen --marketplace smyrna-pergamum/web-design-skills`
+Install: `/plugin install chalkboard-kitchen --marketplace DavidSAkbulut/web-design-skills`

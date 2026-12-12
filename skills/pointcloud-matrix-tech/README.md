@@ -47,7 +47,7 @@ pointcloud-matrix-tech/
 ## Install
 
 ```bash
-/plugin marketplace add smyrna-pergamum/web-design-skills
+/plugin marketplace add DavidSAkbulut/web-design-skills
 /plugin install pointcloud-matrix-tech@web-design-skills
 ```
 
@@ -81,4 +81,4 @@ Code and documentation: [MIT](../../LICENSE).
 Teknoloji, veri ve yapay zekâ ürünleri için koyu "mühendislik çizimi" tarzında bir web tasarım skill'i. Üç imza katman:
 arka planda akan **Matrix yağmuru**, butonlara yapışan **mıknatıslı imleç** ve fareye doğru çekilen **nokta bulutu hero**.
 Örnek site kurgusal "Atlasio" mekânsal veri platformu (EN/TR). Kurulum:
-`/plugin marketplace add smyrna-pergamum/web-design-skills` ve `/plugin install pointcloud-matrix-tech@web-design-skills`.
+`/plugin marketplace add DavidSAkbulut/web-design-skills` ve `/plugin install pointcloud-matrix-tech@web-design-skills`.

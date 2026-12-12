@@ -10,7 +10,7 @@ The visitor scrolls into the product's world (here: a home network), stops at on
 with real, checkable facts. Structure and HUD follow igloo.inc's single-scene journey; colours, objects and copy
 belong to the product.
 
-The reference build is the real website for **[LANORA](https://github.com/smyrna-pergamum/Lanora)**, a free,
+The reference build is the real website for **[LANORA](https://github.com/DavidSAkbulut/Lanora)**, a free,
 open-source network scanner for Windows: `example/` is the static build (open `example/index.html` through a web
 server), `source/` the SvelteKit project. Detailed code is in `references/components.md`; `screenshots/` shows every
 chapter on desktop and mobile.

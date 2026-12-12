@@ -42,10 +42,10 @@ pasted into agents that don't. See the [main README](../../README.md#install) fo
 
 ```bash
 # Claude Code (2.1.275+ in one step)
-/plugin install atlasio-cinematic-studio --marketplace smyrna-pergamum/web-design-skills
+/plugin install atlasio-cinematic-studio --marketplace DavidSAkbulut/web-design-skills
 
 # Claude Code (older versions)
-/plugin marketplace add smyrna-pergamum/web-design-skills
+/plugin marketplace add DavidSAkbulut/web-design-skills
 /plugin install atlasio-cinematic-studio@web-design-skills
 ```
 

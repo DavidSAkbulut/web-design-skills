@@ -50,4 +50,4 @@ rubber-hose-cartoon-app/
 node scripts/screenshots.mjs example screenshots
 ```
 
-Live site: https://smyrna-pergamum.github.io/wortschatz-karten/ · App: https://github.com/smyrna-pergamum/wortschatz-karten
+Live site: https://davidsakbulut.github.io/wortschatz-karten/ · App: https://github.com/DavidSAkbulut/wortschatz-karten

@@ -1,6 +1,6 @@
 # LANORA website
 
-The website for [LANORA](https://github.com/smyrna-pergamum/Lanora), the free, open-source network scanner for
+The website for [LANORA](https://github.com/DavidSAkbulut/Lanora), the free, open-source network scanner for
 Windows. It is an experimental, scroll-driven 3D page: the visitor travels into a network, past its devices, ports,
 findings and reports, and back out to a single `127.0.0.1` dome.
 

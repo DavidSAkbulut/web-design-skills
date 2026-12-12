@@ -76,7 +76,7 @@ One sticky stage holds the grid, the canvas, the SVG fallback, the readout, the 
           <p class="lead" data-k="heroP">Kilit is a messenger and encrypted vault with no account, no phone number and no server of its own. Messages are encrypted on your device and leave it only through Tor.</p>
           <div class="actions">
             <a class="btn primary" href="#download"><svg class="ico" aria-hidden="true"><use href="#i-dl"/></svg><span data-k="ctaDl">Download</span></a>
-            <a class="btn ghost" href="https://github.com/smyrna-pergamum/kilit-messenger"><svg class="ico" aria-hidden="true"><use href="#i-gh"/></svg><span data-k="viewGh">View on GitHub</span></a>
+            <a class="btn ghost" href="https://github.com/DavidSAkbulut/kilit-messenger"><svg class="ico" aria-hidden="true"><use href="#i-gh"/></svg><span data-k="viewGh">View on GitHub</span></a>
           </div>
           <div class="meta"><span>v0.1.5-alpha</span><span>Android 7.0+</span><span>Windows 10+</span><span>GPL-3.0-or-later</span></div>
         </div>

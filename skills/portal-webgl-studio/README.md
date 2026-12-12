@@ -42,7 +42,7 @@ portal-webgl-studio/
 ## Install
 
 ```bash
-/plugin marketplace add smyrna-pergamum/web-design-skills
+/plugin marketplace add DavidSAkbulut/web-design-skills
 /plugin install portal-webgl-studio@web-design-skills
 ```
 
@@ -75,4 +75,4 @@ Code and documentation: [MIT](../../LICENSE).
 
 Yaratıcı stüdyo ve ajans siteleri için tam ekran WebGL portal, monospace arayüz, 3B cam proje galerisi, "bana bir şey
 sor" terminali ve ortam sesi içeren deneysel bir web tasarım skill'i. Örnek site kurgusal "Atlasio" stüdyosu (EN/TR).
-Kurulum: `/plugin marketplace add smyrna-pergamum/web-design-skills` ve `/plugin install portal-webgl-studio@web-design-skills`.
+Kurulum: `/plugin marketplace add DavidSAkbulut/web-design-skills` ve `/plugin install portal-webgl-studio@web-design-skills`.

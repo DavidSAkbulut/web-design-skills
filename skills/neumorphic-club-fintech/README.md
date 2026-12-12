@@ -51,7 +51,7 @@ neumorphic-club-fintech/
 ## Install
 
 ```bash
-/plugin marketplace add smyrna-pergamum/web-design-skills
+/plugin marketplace add DavidSAkbulut/web-design-skills
 /plugin install neumorphic-club-fintech@web-design-skills
 ```
 
@@ -88,4 +88,4 @@ Sayfa koyu; kartlar, paneller, jetonlar ve telefon açık renk. Derinlik yalnız
 eden **ışık kaynağı** (sayfadaki tüm gölgeler onunla döner), scroll'da kelime kelime aydınlanan **oyma metin**, fareyle
 eğilen kabartma kart, yuvadan yükselen telefon, basılabilir ödül jetonları, dönen kilit kadranı ve **kaydırarak katıl**
 kontrolü. Tek tuşla malzemeler yer değiştirir: açık sayfa, koyu kartlar. Örnek site kurgusal "Atlasio Reserve" kart kulübü (EN/TR). Kurulum:
-`/plugin marketplace add smyrna-pergamum/web-design-skills` ve `/plugin install neumorphic-club-fintech@web-design-skills`.
+`/plugin marketplace add DavidSAkbulut/web-design-skills` ve `/plugin install neumorphic-club-fintech@web-design-skills`.

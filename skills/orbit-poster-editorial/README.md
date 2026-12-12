@@ -51,10 +51,10 @@ orbit-poster-editorial/
 
 ```bash
 # Claude Code (2.1.275+ in one step)
-/plugin install orbit-poster-editorial --marketplace smyrna-pergamum/web-design-skills
+/plugin install orbit-poster-editorial --marketplace DavidSAkbulut/web-design-skills
 
 # Claude Code (older versions)
-/plugin marketplace add smyrna-pergamum/web-design-skills
+/plugin marketplace add DavidSAkbulut/web-design-skills
 /plugin install orbit-poster-editorial@web-design-skills
 ```
 

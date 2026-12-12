@@ -53,10 +53,10 @@ ticket-cube-language-school/
 
 ```bash
 # Claude Code (2.1.275+ in one step)
-/plugin install ticket-cube-language-school --marketplace smyrna-pergamum/web-design-skills
+/plugin install ticket-cube-language-school --marketplace DavidSAkbulut/web-design-skills
 
 # Claude Code (older versions)
-/plugin marketplace add smyrna-pergamum/web-design-skills
+/plugin marketplace add DavidSAkbulut/web-design-skills
 /plugin install ticket-cube-language-school@web-design-skills
 ```
 

@@ -48,7 +48,7 @@ gravity-lens-space/
 ## Install
 
 ```bash
-/plugin marketplace add smyrna-pergamum/web-design-skills
+/plugin marketplace add DavidSAkbulut/web-design-skills
 /plugin install gravity-lens-space@web-design-skills
 ```
 
@@ -85,5 +85,5 @@ Uzay, bilim ve lansman siteleri için sinematik bir web tasarım skill'i. Açık
 "pencereler": gerçek zamanlı kara delik shader'ı, imleci takip eden video önizlemeleri, eğilen astronot sahnesi, gerçek
 formülle çalışan zaman genişlemesi hesaplayıcısı, tesseract koridoru, dev yazıların önünde fareyi takip eden astronot
 ve imlece göre harfleri kalınlaşan başlıklar. Örnek site kurgusal "Atlasio" derin uzay keşfi
-(EN/TR). Kurulum: `/plugin marketplace add smyrna-pergamum/web-design-skills` ve
+(EN/TR). Kurulum: `/plugin marketplace add DavidSAkbulut/web-design-skills` ve
 `/plugin install gravity-lens-space@web-design-skills`.

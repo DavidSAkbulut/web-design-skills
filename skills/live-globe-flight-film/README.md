@@ -61,7 +61,7 @@ Map: [CesiumJS](https://github.com/CesiumGS/cesium) (Apache-2.0), Esri World Ima
 Geographics), NASA Black Marble via NASA GIBS. Place search: Open-Meteo (GeoNames, CC BY 4.0). Sounds: Pixabay
 Content License. Aircraft models are generated in code from public dimensions; names are their makers' trademarks.
 
-Live site: https://smyrna-pergamum.github.io/skyroam/ · Game: https://github.com/smyrna-pergamum/skyroam
+Live site: https://davidsakbulut.github.io/skyroam/ · Game: https://github.com/DavidSAkbulut/skyroam
 
 ---
 

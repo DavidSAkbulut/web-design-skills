@@ -17,7 +17,7 @@ The engineering is part of the skill:
 - Playwright + axe tests
 - a GitHub Pages workflow
 
-The reference build is the real website for **[LANORA](https://github.com/smyrna-pergamum/Lanora)**, the free,
+The reference build is the real website for **[LANORA](https://github.com/DavidSAkbulut/Lanora)**, the free,
 open-source network scanner for Windows.
 
 ![Hero](screenshots/01-hero.png)
@@ -57,7 +57,7 @@ network-journey-webgl/
 ## Install
 
 ```bash
-/plugin marketplace add smyrna-pergamum/web-design-skills
+/plugin marketplace add DavidSAkbulut/web-design-skills
 /plugin install network-journey-webgl@web-design-skills
 ```
 
@@ -98,4 +98,4 @@ Gerçek HTML bölümlerin arkasında tek bir Three.js dünyası var; kamera tek 
 ilerliyor. Köşelerde HUD var, 3D nesnelere etiketler bağlı, parçacıklar çizimlere dönüşüyor. Renkler orman yeşili ve
 lime. Altyapı da skill'in parçası: SvelteKit statik build, dört kalite basamağı, ilk boyamada 43 KB JavaScript, sıkı
 CSP, Playwright + axe testleri ve GitHub Pages iş akışı. Örnek, LANORA ağ tarayıcısının gerçek sitesi. Kurulum:
-`/plugin marketplace add smyrna-pergamum/web-design-skills` ve `/plugin install network-journey-webgl@web-design-skills`.
+`/plugin marketplace add DavidSAkbulut/web-design-skills` ve `/plugin install network-journey-webgl@web-design-skills`.
