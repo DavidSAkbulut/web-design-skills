@@ -38,7 +38,7 @@ test('links are real and external links are safe', async ({ page }) => {
   for (const l of links) {
     expect(l.href, 'empty href').not.toBe('');
     if (l.href.startsWith('http')) {
-      expect(l.href).toMatch(/^https:\/\/github\.com\/smyrna-pergamum\/Lanora/);
+      expect(l.href).toMatch(/^https:\/\/github\.com\/DavidSAkbulut\/Lanora/);
       expect(l.rel).toContain('noopener');
     } else expect(l.href.startsWith('#') || l.href.startsWith('/')).toBe(true);
   }
