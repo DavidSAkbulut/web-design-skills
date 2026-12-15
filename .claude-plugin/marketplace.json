@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "A library of web design skills for AI coding agents: each one teaches a complete visual style, with a reference site, screenshots and copy-ready components.",
-    "version": "1.11.0"
+    "version": "1.12.0"
   },
   "plugins": [
     {
@@ -240,6 +240,15 @@
       "strict": false,
       "skills": [
         "./skills/antiquarian-drift-editorial"
+      ]
+    },
+    {
+      "name": "beacon-assembly-showcase",
+      "description": "Product sites for mobile apps, on-device AI and local servers as a lighthouse at night: abyss blue-black, teal and amber beam, glass panels, a scroll-driven assembly where a sticky Android phone changes with each step, a real demo recording, measured bars and a two-mode network diagram. No CDN.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/beacon-assembly-showcase"
       ]
     }
   ]
